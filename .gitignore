@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP
+/vendor/
+/composer.lock
+/.env
+
+# IDEs
+/.idea/
+/.vscode/
+
+# Node
+/node_modules/
+
+# Logs
+*.log
+
+# Database
+*.sqlite
+
+# Misc
+.env.local
+.env.*.local
+
+# Build
+dist/
+
+# SQL migrations
+php/migrations/

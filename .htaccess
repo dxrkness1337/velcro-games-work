@@ -1,0 +1,5 @@
+# Legacy portfolio URLs → catalog (301)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^portfolio/?$ catalog.php [R=301,L]
+</IfModule>
